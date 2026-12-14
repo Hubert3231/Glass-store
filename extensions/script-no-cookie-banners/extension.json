@@ -1,0 +1,16 @@
+{
+  "id": "script-no-cookie-banners",
+  "type": "userscript",
+  "name": "Bez banerów cookies",
+  "version": "1.0.0",
+  "description": "Ukrywa najpopularniejsze okna z prośbą o zgodę na ciasteczka (OneTrust, Cookiebot, Didomi i inne).",
+  "tags": [
+    "funkcje",
+    "prywatność",
+    "porządek"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

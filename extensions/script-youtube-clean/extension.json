@@ -1,0 +1,15 @@
+{
+  "id": "script-youtube-clean",
+  "type": "userscript",
+  "name": "YouTube bez Shorts",
+  "version": "1.0.0",
+  "description": "Ukrywa sekcje i przyciski Shorts na YouTube.",
+  "tags": [
+    "funkcje",
+    "youtube"
+  ],
+  "permissions": [
+    "youtube.com"
+  ],
+  "author": "Hubert3231"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Mięta",
+    "kind": "light-glass",
+    "win": "#DDF3EA",
+    "p1": "#A7E3CB",
+    "p2": "#BFE9F2",
+    "p3": "#D9F2C7",
+    "pb": "#EEF9F4",
+    "accent": "#1FA67A"
+  },
+  {
+    "name": "Cytryna",
+    "kind": "light-solid",
+    "win": "#FBF4D2",
+    "p1": "#F7E58B",
+    "p2": "#FAD6A5",
+    "p3": "#FFF2B8",
+    "pb": "#FFFBE6",
+    "accent": "#C79100"
+  },
+  {
+    "name": "Niebo",
+    "kind": "light-glass",
+    "win": "#DCEBFA",
+    "p1": "#9CC8F5",
+    "p2": "#C9B8F5",
+    "p3": "#B8F0F0",
+    "pb": "#EEF5FD",
+    "accent": "#2B7BE4"
+  },
+  {
+    "name": "Róża",
+    "kind": "light-glass",
+    "win": "#FBE3EC",
+    "p1": "#F6B6CF",
+    "p2": "#E3BDF5",
+    "p3": "#FBD0C4",
+    "pb": "#FDF1F6",
+    "accent": "#D6336C"
+  }
+]

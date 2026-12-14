@@ -1,0 +1,16 @@
+{
+  "id": "script-youtube-focus",
+  "type": "userscript",
+  "name": "YouTube: skupienie",
+  "version": "1.0.0",
+  "description": "Ukrywa komentarze i polecane filmy obok odtwarzacza, żebyś oglądał, a nie przewijał.",
+  "tags": [
+    "funkcje",
+    "youtube",
+    "skupienie"
+  ],
+  "permissions": [
+    "youtube.com"
+  ],
+  "author": "Hubert3231"
+}

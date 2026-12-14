@@ -1,0 +1,8 @@
+{
+  "name": "Przycisk „na górę”",
+  "matches": [
+    "*"
+  ],
+  "css": "",
+  "js": "if(window.top===window){var b=document.createElement('button');b.textContent='\\u2191';b.setAttribute('aria-label','Na g\\u00f3r\\u0119');b.style.cssText='position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(37,99,235,.92);color:#fff;font:700 20px/44px system-ui;cursor:pointer;z-index:2147483647;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(0,0,0,.35)';b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};var add=function(){if(document.body&&!b.isConnected)document.body.appendChild(b)};add();document.addEventListener('DOMContentLoaded',add);window.addEventListener('scroll',function(){var s=(window.scrollY||0)>900;b.style.opacity=s?'1':'0';b.style.pointerEvents=s?'auto':'none';},{passive:true});}"
+}

@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "name": "Glass Store",
+  "updated": "2026-12-13",
+  "extensions": [
+    {
+      "id": "wallpapers-lowpoly",
+      "type": "wallpapers",
+      "name": "Geometria",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć tapet z trójkątnych wzorów w nasyconych kolorach.",
+      "tags": [
+        "tapety",
+        "wzory",
+        "geometria"
+      ],
+      "preview": "extensions/wallpapers-lowpoly/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "geometria-01.jpg",
+          "size": 93344,
+          "sha256": "4a3e5369eccea5c689524cd8510d9493b4b85b4ccd80f608ef5255a4083362a4"
+        },
+        {
+          "name": "geometria-02.jpg",
+          "size": 85456,
+          "sha256": "8fe27e2ff3d7e4721d2672e19792df8f6af8be162064b4da6c2aecb887f4654a"
+        },
+        {
+          "name": "geometria-03.jpg",
+          "size": 86859,
+          "sha256": "e5f5e91101edfdd68cbdca7dd2af03ab22eac473207869a733ec20e50d8600ca"
+        },
+        {
+          "name": "geometria-04.jpg",
+          "size": 87810,
+          "sha256": "e044e6faeeadcddec7af9a64f75e2d9cb6e4b6efcba27f36a5a32009f75526e5"
+        },
+        {
+          "name": "geometria-05.jpg",
+          "size": 84167,
+          "sha256": "3c9dee77eb836cb3db526bc38888fe6df1024f51f7b6c6f03c3962f4c3229ce2"
+        },
+        {
+          "name": "geometria-06.jpg",
+          "size": 94212,
+          "sha256": "966c60b36e0756078efdffa5b4f53c3f52250a4ee557b48e4f0818bbab1202f1"
+        }
+      ]
+    },
+    {
+      "id": "wallpapers-hills",
+      "type": "wallpapers",
+      "name": "Minimalne krajobrazy",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć minimalistycznych krajobrazów z warstwami wzgórz o różnych porach dnia.",
+      "tags": [
+        "tapety",
+        "krajobraz",
+        "minimalizm"
+      ],
+      "preview": "extensions/wallpapers-hills/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "krajobraz-01.jpg",
+          "size": 100623,
+          "sha256": "2f9bad8b0587a30b240ceea7e47685ddbe8f500bb25e757f4eabb664ebafd816"
+        },
+        {
+          "name": "krajobraz-02.jpg",
+          "size": 100435,
+          "sha256": "d156e9ae06c78da711de475d402f2145d162095defb514466dc5978afa05b1c4"
+        },
+        {
+          "name": "krajobraz-03.jpg",
+          "size": 103865,
+          "sha256": "1de6d5a863406ef89d9ff6d1257ff417b8e2d07148c7b5596e54d3c921ae5bbf"
+        },
+        {
+          "name": "krajobraz-04.jpg",
+          "size": 99278,
+          "sha256": "ffddb63ee87de6be55d39f64847a06d0e731900840166937b6564024a8ab20e7"
+        },
+        {
+          "name": "krajobraz-05.jpg",
+          "size": 100620,
+          "sha256": "9b852d27132aaf14f56ddbe17b3305c1f38abb0eed25df6539db8e1dddf84dbc"
+        },
+        {
+          "name": "krajobraz-06.jpg",
+          "size": 104779,
+          "sha256": "59e883c80796cdd608cfd835d214c66a3a22a207c6f8e3224e8669414e3f1cea"
+        }
+      ]
+    },
+    {
+      "id": "wallpapers-aurora",
+      "type": "wallpapers",
+      "name": "Noc i zorza",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć nocnych tapet z zorzą polarną i gwiazdami. Świetne do ciemnych motywów.",
+      "tags": [
+        "tapety",
+        "ciemne",
+        "noc"
+      ],
+      "preview": "extensions/wallpapers-aurora/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "noc-01.jpg",
+          "size": 102181,
+          "sha256": "1ae634f36865b42996025b23dfcee6f9cf886cbeec8977aee3e67be5abb1914d"
+        },
+        {
+          "name": "noc-02.jpg",
+          "size": 86937,
+          "sha256": "b62d00b20c3a9fd878ef025ebb7d42b1b15f93cf6e16fed9b2190c05063bf9e9"
+        },
+        {
+          "name": "noc-03.jpg",
+          "size": 96153,
+          "sha256": "dc19feb9989273321d118fa78eafabdd330324957339b47013a72efb81ad30bc"
+        },
+        {
+          "name": "noc-04.jpg",
+          "size": 101057,
+          "sha256": "4ebd8a5fb5af65a2c719c6a486af5f4e8f1e1b9d09b44c6d5a8f2e6f9d2b2938"
+        },
+        {
+          "name": "noc-05.jpg",
+          "size": 89899,
+          "sha256": "5978580f2105ed0166ce5ac582263fa05fdf5d4b2c723c0ef95078f60b8c9952"
+        },
+        {
+          "name": "noc-06.jpg",
+          "size": 89949,
+          "sha256": "5efca852d38802c2a68874733b1ce8d5703e0d8600968a7c5d509f9c15da6d3f"
+        }
+      ]
+    },
+    {
+      "id": "wallpapers-pastel",
+      "type": "wallpapers",
+      "name": "Pastelowe gradienty",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć miękkich, pastelowych tapet. Spokojne i jasne, pasują do jasnych motywów.",
+      "tags": [
+        "tapety",
+        "jasne",
+        "gradient"
+      ],
+      "preview": "extensions/wallpapers-pastel/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "pastel-01.jpg",
+          "size": 92148,
+          "sha256": "41744215e3596a53fbd869e848761e0f7f8e67505560c661cdbaf25b5d7fb2a6"
+        },
+        {
+          "name": "pastel-02.jpg",
+          "size": 92049,
+          "sha256": "2021c535ffea1451062ba96d3faf3b6ebf6164e9f19265a2b9908714763d08ea"
+        },
+        {
+          "name": "pastel-03.jpg",
+          "size": 91792,
+          "sha256": "7edd68f3de5f3f2def2c555b8877246e902622d6d3545c89eecfa55fc18931b7"
+        },
+        {
+          "name": "pastel-04.jpg",
+          "size": 90883,
+          "sha256": "5df325de7c541f3d67b0b9d60f6b323becfa938e1b0e6a2be0d98c64e5eb5418"
+        },
+        {
+          "name": "pastel-05.jpg",
+          "size": 91676,
+          "sha256": "844b34e2159c6f50d97ce8e60030b682da52d2f80b9bebb877dd8ccd9f7353d9"
+        },
+        {
+          "name": "pastel-06.jpg",
+          "size": 91594,
+          "sha256": "b6bf8a0f8325673bb150ed37b22204af7e70301228659edc0cc1c8e170819b79"
+        }
+      ]
+    },
+    {
+      "id": "themes-day",
+      "type": "themes",
+      "name": "Kolory dnia",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery jasne, świeże motywy: mięta, cytryna, niebo i róża.",
+      "tags": [
+        "motywy",
+        "jasne"
+      ],
+      "preview": "extensions/themes-day/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 754,
+          "sha256": "2fd97f53f2f869b5cf05e8387283757279760b3d17667312012b37f2a6ebce61"
+        }
+      ]
+    },
+    {
+      "id": "themes-night",
+      "type": "themes",
+      "name": "Kolory nocy",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery ciemne motywy: granat, grafit, leśna zieleń i bordo.",
+      "tags": [
+        "motywy",
+        "ciemne"
+      ],
+      "preview": "extensions/themes-night/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 754,
+          "sha256": "d5369756ab77e442133aede6dafb3e3e3b1e185f7e7f61a74b6dec440ea41fb4"
+        }
+      ]
+    },
+    {
+      "id": "themes-retro",
+      "type": "themes",
+      "name": "Retro",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery motywy w stylu dawnych ekranów: sepia, terminal, bursztyn i synthwave.",
+      "tags": [
+        "motywy",
+        "retro"
+      ],
+      "preview": "extensions/themes-retro/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 757,
+          "sha256": "287e838f5042e5585ebfe3865cae422a23e51e488320d5a241f65631b75488cb"
+        }
+      ]
+    },
+    {
+      "id": "themes-glass",
+      "type": "themes",
+      "name": "Szkło kolorowe",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery półprzezroczyste motywy w kolorach szlachetnych kamieni.",
+      "tags": [
+        "motywy",
+        "szkło"
+      ],
+      "preview": "extensions/themes-glass/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 752,
+          "sha256": "3bb7d92cdd43b1741dd097fade1b5e678d6fe00b81cf53f025259504bf1babf6"
+        }
+      ]
+    },
+    {
+      "id": "presets-start",
+      "type": "presets",
+      "name": "Strony startowe",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Pięć gotowych ustawień strony startowej: skupienie, wyszukiwarka na dole, zegar po lewej, gwiazdy i śnieg.",
+      "tags": [
+        "start",
+        "układ"
+      ],
+      "preview": "extensions/presets-start/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "presets.json",
+          "size": 782,
+          "sha256": "04ad7ee06abd9d2c2fee73bcdebf1425149263695875eb7aa1ff8273994e5526"
+        }
+      ]
+    },
+    {
+      "id": "presets-layouts",
+      "type": "presets",
+      "name": "Układy panelu",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Pięć gotowych układów kart i paska: minimalny, miękki, ostry, boczny jak w Zen i klasyczny. Zastosujesz jednym kliknięciem.",
+      "tags": [
+        "układ",
+        "karty",
+        "panel"
+      ],
+      "preview": "extensions/presets-layouts/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "presets.json",
+          "size": 1062,
+          "sha256": "2ca1ff74c6ccbc3d117ed199d00e4d2adc317e41d062f8c799eace24349e9aa9"
+        }
+      ]
+    },
+    {
+      "id": "script-no-cookie-banners",
+      "type": "userscript",
+      "name": "Bez banerów cookies",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Ukrywa najpopularniejsze okna z prośbą o zgodę na ciasteczka (OneTrust, Cookiebot, Didomi i inne).",
+      "tags": [
+        "funkcje",
+        "prywatność",
+        "porządek"
+      ],
+      "preview": "extensions/script-no-cookie-banners/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 687,
+          "sha256": "e6b1d24af3c09f9e6b59ba29132fcb1987a8bb313701d8a2469e8fe704391c36"
+        }
+      ]
+    },
+    {
+      "id": "script-dark-pages",
+      "type": "userscript",
+      "name": "Ciemny tryb stron",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Odwraca jasne kolory na wszystkich stronach, żeby czytało się wygodniej w nocy. Obrazy i filmy zachowują naturalne kolory.",
+      "tags": [
+        "funkcje",
+        "ciemny",
+        "oczy"
+      ],
+      "preview": "extensions/script-dark-pages/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 274,
+          "sha256": "c02c821db9909cfbfaed53d213b9eeed033d6afed503c135e6d1d2eb8ea54e00"
+        }
+      ]
+    },
+    {
+      "id": "script-back-to-top",
+      "type": "userscript",
+      "name": "Przycisk „na górę”",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Dodaje w rogu strony okrągły przycisk powrotu na górę, gdy przewiniesz dłuższą stronę.",
+      "tags": [
+        "funkcje",
+        "wygoda"
+      ],
+      "preview": "extensions/script-back-to-top/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 909,
+          "sha256": "08ae3389feed5b5f1f2f90e2bf213ecbce626b4c143bb87da950aa60e398bd7e"
+        }
+      ]
+    },
+    {
+      "id": "script-youtube-clean",
+      "type": "userscript",
+      "name": "YouTube bez Shorts",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Ukrywa sekcje i przyciski Shorts na YouTube.",
+      "tags": [
+        "funkcje",
+        "youtube"
+      ],
+      "preview": "extensions/script-youtube-clean/preview.jpg",
+      "permissions": [
+        "youtube.com"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 438,
+          "sha256": "a23852e1959c8c827549739c19fd2eead7bbb12ce072f1af4126b4beac27ed1b"
+        }
+      ]
+    },
+    {
+      "id": "script-youtube-focus",
+      "type": "userscript",
+      "name": "YouTube: skupienie",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Ukrywa komentarze i polecane filmy obok odtwarzacza, żebyś oglądał, a nie przewijał.",
+      "tags": [
+        "funkcje",
+        "youtube",
+        "skupienie"
+      ],
+      "preview": "extensions/script-youtube-focus/preview.jpg",
+      "permissions": [
+        "youtube.com"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 208,
+          "sha256": "948a6c140b7b4db25a3b382fa4bb0f8d483b40c618c57e9c355bbb89fe5497bc"
+        }
+      ]
+    }
+  ]
+}

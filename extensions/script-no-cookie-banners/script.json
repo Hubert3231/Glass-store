@@ -1,0 +1,8 @@
+{
+  "name": "Bez banerów cookies",
+  "matches": [
+    "*"
+  ],
+  "css": "#onetrust-banner-sdk,#onetrust-consent-sdk,#CybotCookiebotDialog,#CybotCookiebotDialogBodyUnderlay,.fc-consent-root,#sp_message_container_,div[id^=\"sp_message_container\"],.qc-cmp2-container,.cc-window,.cc-banner,.cookiebar,#cookiebar,.cookie-banner,#cookie-banner,.cookie-notice,#cookie-notice,.cookie-consent,#cookie-consent,.gdpr-banner,#gdpr-banner,#didomi-host,.didomi-popup-container,#usercentrics-root,.truste_overlay,#truste-consent-track,.js-cookie-consent,.cmp-container,#cmpbox,#cmpbox2,.evidon-banner,#hs-eu-cookie-confirmation{display:none!important}html,body{overflow:auto!important}",
+  "js": ""
+}

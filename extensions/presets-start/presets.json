@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Skupienie",
+    "settings": {
+      "ShowClock": true,
+      "ShowTitle": false,
+      "ShowTiles": false,
+      "ShowWidgets": false,
+      "SearchPos": "center",
+      "AnimBg": "none"
+    }
+  },
+  {
+    "name": "Wyszukiwarka u dołu",
+    "settings": {
+      "SearchPos": "bottom",
+      "ShowClock": true,
+      "ShowTiles": true
+    }
+  },
+  {
+    "name": "Zegar po lewej",
+    "settings": {
+      "ClockPos": "left",
+      "SearchPos": "center",
+      "ShowClock": true
+    }
+  },
+  {
+    "name": "Gwiaździsta noc",
+    "settings": {
+      "AnimBg": "stars",
+      "ShowClock": true,
+      "ShowTitle": false
+    }
+  },
+  {
+    "name": "Zimowy śnieg",
+    "settings": {
+      "AnimBg": "snow",
+      "ShowClock": true,
+      "ShowTitle": false
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "YouTube: skupienie",
+  "matches": [
+    "youtube.com"
+  ],
+  "css": "#comments,#related,ytd-watch-next-secondary-results-renderer,#secondary.ytd-watch-flexy{display:none!important}",
+  "js": ""
+}

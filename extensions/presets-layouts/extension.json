@@ -1,0 +1,13 @@
+{
+  "id": "presets-layouts",
+  "type": "presets",
+  "name": "Układy panelu",
+  "version": "1.0.0",
+  "description": "Pięć gotowych układów kart i paska: minimalny, miękki, ostry, boczny jak w Zen i klasyczny. Zastosujesz jednym kliknięciem.",
+  "tags": [
+    "układ",
+    "karty",
+    "panel"
+  ],
+  "author": "Hubert3231"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Rubin",
+    "kind": "dark-glass",
+    "win": "#3A0A14",
+    "p1": "#C21E3A",
+    "p2": "#6B0F2A",
+    "p3": "#E0553A",
+    "pb": "#1C060B",
+    "accent": "#FF5C7A"
+  },
+  {
+    "name": "Szmaragd",
+    "kind": "dark-glass",
+    "win": "#06301F",
+    "p1": "#10B981",
+    "p2": "#047857",
+    "p3": "#34D399",
+    "pb": "#041A12",
+    "accent": "#34E0A1"
+  },
+  {
+    "name": "Szafir",
+    "kind": "dark-glass",
+    "win": "#0A1E4A",
+    "p1": "#2563EB",
+    "p2": "#1D4ED8",
+    "p3": "#38BDF8",
+    "pb": "#060F28",
+    "accent": "#5AA2FF"
+  },
+  {
+    "name": "Ametyst",
+    "kind": "dark-glass",
+    "win": "#24113F",
+    "p1": "#8B5CF6",
+    "p2": "#6D28D9",
+    "p3": "#C084FC",
+    "pb": "#12091F",
+    "accent": "#B794FF"
+  }
+]

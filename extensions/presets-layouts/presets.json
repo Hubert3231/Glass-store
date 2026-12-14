@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Minimalny",
+    "settings": {
+      "TabStyle": "mini",
+      "Density": "compact",
+      "TabLayout": "top",
+      "AddressWidth": "medium",
+      "BookmarksBar": "newtab",
+      "Animations": true
+    }
+  },
+  {
+    "name": "Miękki bąbel",
+    "settings": {
+      "TabStyle": "bubble",
+      "Density": "comfy",
+      "TabLayout": "top",
+      "AddressWidth": "medium",
+      "IconPack": "thin"
+    }
+  },
+  {
+    "name": "Ostry kwadrat",
+    "settings": {
+      "TabStyle": "square",
+      "Density": "normal",
+      "TabLayout": "top",
+      "AddressWidth": "full",
+      "IconPack": "bold"
+    }
+  },
+  {
+    "name": "Boczny jak w Zen",
+    "settings": {
+      "TabLayout": "side",
+      "TabStyle": "round",
+      "Density": "comfy",
+      "SideBookmarks": true,
+      "SideCompact": false,
+      "AddressWidth": "medium"
+    }
+  },
+  {
+    "name": "Klasyczny górny",
+    "settings": {
+      "TabLayout": "top",
+      "TabStyle": "classic",
+      "Density": "normal",
+      "AddressWidth": "full",
+      "IconPack": "line"
+    }
+  }
+]

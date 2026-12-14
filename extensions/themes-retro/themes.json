@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Sepia",
+    "kind": "light-solid",
+    "win": "#EADBC0",
+    "p1": "#D9C29A",
+    "p2": "#C9A978",
+    "p3": "#E6D2A8",
+    "pb": "#F3E8D2",
+    "accent": "#9C5B1E"
+  },
+  {
+    "name": "Terminal",
+    "kind": "dark-solid",
+    "win": "#07140C",
+    "p1": "#0E2A18",
+    "p2": "#103B20",
+    "p3": "#0A2012",
+    "pb": "#050E08",
+    "accent": "#3DFF7A"
+  },
+  {
+    "name": "Bursztyn",
+    "kind": "dark-solid",
+    "win": "#1F1405",
+    "p1": "#3A2608",
+    "p2": "#4A3010",
+    "p3": "#2A1A06",
+    "pb": "#150E03",
+    "accent": "#FFB020"
+  },
+  {
+    "name": "Synthwave",
+    "kind": "dark-glass",
+    "win": "#1A0B3A",
+    "p1": "#FF2E97",
+    "p2": "#7A1FD8",
+    "p3": "#1FD6FF",
+    "pb": "#10062A",
+    "accent": "#FF5CC8"
+  }
+]

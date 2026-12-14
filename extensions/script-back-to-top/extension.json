@@ -1,0 +1,15 @@
+{
+  "id": "script-back-to-top",
+  "type": "userscript",
+  "name": "Przycisk „na górę”",
+  "version": "1.0.0",
+  "description": "Dodaje w rogu strony okrągły przycisk powrotu na górę, gdy przewiniesz dłuższą stronę.",
+  "tags": [
+    "funkcje",
+    "wygoda"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

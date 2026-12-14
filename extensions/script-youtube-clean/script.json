@@ -1,0 +1,8 @@
+{
+  "name": "YouTube bez Shorts",
+  "matches": [
+    "youtube.com"
+  ],
+  "css": "ytd-reel-shelf-renderer,ytd-rich-shelf-renderer[is-shorts],ytd-guide-entry-renderer:has(a[title=\"Shorts\"]),ytd-mini-guide-entry-renderer[aria-label=\"Shorts\"],a[href^=\"/shorts\"]:not([aria-label]){display:none!important}ytd-rich-item-renderer:has(a[href^=\"/shorts\"]),ytd-video-renderer:has(a[href^=\"/shorts\"]){display:none!important}",
+  "js": ""
+}

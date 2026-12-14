@@ -1,0 +1,12 @@
+{
+  "id": "themes-night",
+  "type": "themes",
+  "name": "Kolory nocy",
+  "version": "1.0.0",
+  "description": "Cztery ciemne motywy: granat, grafit, leśna zieleń i bordo.",
+  "tags": [
+    "motywy",
+    "ciemne"
+  ],
+  "author": "Hubert3231"
+}

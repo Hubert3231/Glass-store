@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Północ",
+    "kind": "dark-glass",
+    "win": "#0E1633",
+    "p1": "#1F3A8A",
+    "p2": "#3B1F7A",
+    "p3": "#0E5A7A",
+    "pb": "#0A1024",
+    "accent": "#6EA8FF"
+  },
+  {
+    "name": "Grafit",
+    "kind": "dark-solid",
+    "win": "#1C1D22",
+    "p1": "#2A2C34",
+    "p2": "#3A3D48",
+    "p3": "#20222A",
+    "pb": "#14151A",
+    "accent": "#9AA7FF"
+  },
+  {
+    "name": "Las nocą",
+    "kind": "dark-glass",
+    "win": "#0D2218",
+    "p1": "#14532D",
+    "p2": "#0F766E",
+    "p3": "#1E3A1F",
+    "pb": "#08140E",
+    "accent": "#4ADE9A"
+  },
+  {
+    "name": "Bordo",
+    "kind": "dark-glass",
+    "win": "#2A0F1C",
+    "p1": "#7A1F3D",
+    "p2": "#4A1D6A",
+    "p3": "#8A3A2A",
+    "pb": "#1A0911",
+    "accent": "#FF7AA2"
+  }
+]

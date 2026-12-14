@@ -1,0 +1,12 @@
+{
+  "id": "presets-start",
+  "type": "presets",
+  "name": "Strony startowe",
+  "version": "1.0.0",
+  "description": "Pięć gotowych ustawień strony startowej: skupienie, wyszukiwarka na dole, zegar po lewej, gwiazdy i śnieg.",
+  "tags": [
+    "start",
+    "układ"
+  ],
+  "author": "Hubert3231"
+}

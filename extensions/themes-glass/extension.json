@@ -1,0 +1,12 @@
+{
+  "id": "themes-glass",
+  "type": "themes",
+  "name": "Szkło kolorowe",
+  "version": "1.0.0",
+  "description": "Cztery półprzezroczyste motywy w kolorach szlachetnych kamieni.",
+  "tags": [
+    "motywy",
+    "szkło"
+  ],
+  "author": "Hubert3231"
+}

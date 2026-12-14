@@ -1,0 +1,12 @@
+{
+  "id": "themes-day",
+  "type": "themes",
+  "name": "Kolory dnia",
+  "version": "1.0.0",
+  "description": "Cztery jasne, świeże motywy: mięta, cytryna, niebo i róża.",
+  "tags": [
+    "motywy",
+    "jasne"
+  ],
+  "author": "Hubert3231"
+}

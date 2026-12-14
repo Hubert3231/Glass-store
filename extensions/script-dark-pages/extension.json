@@ -1,0 +1,16 @@
+{
+  "id": "script-dark-pages",
+  "type": "userscript",
+  "name": "Ciemny tryb stron",
+  "version": "1.0.0",
+  "description": "Odwraca jasne kolory na wszystkich stronach, żeby czytało się wygodniej w nocy. Obrazy i filmy zachowują naturalne kolory.",
+  "tags": [
+    "funkcje",
+    "ciemny",
+    "oczy"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

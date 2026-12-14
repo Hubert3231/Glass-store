@@ -1,0 +1,12 @@
+{
+  "id": "themes-retro",
+  "type": "themes",
+  "name": "Retro",
+  "version": "1.0.0",
+  "description": "Cztery motywy w stylu dawnych ekranów: sepia, terminal, bursztyn i synthwave.",
+  "tags": [
+    "motywy",
+    "retro"
+  ],
+  "author": "Hubert3231"
+}
