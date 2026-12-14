@@ -1,0 +1,37 @@
+name: Indeks sklepu
+
+on:
+  push:
+    branches: [main]
+    paths: ['extensions/**', 'tools/**']
+  pull_request:
+    paths: ['extensions/**', 'tools/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sprawdź rozszerzenia
+        run: python tools/build_index.py --check
+
+      - name: Zbuduj index.json
+        if: github.event_name != 'pull_request'
+        run: python tools/build_index.py
+
+      - name: Zapisz zmiany w index.json
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "glass-store-bot"
+          git config user.email "glass-store-bot@users.noreply.github.com"
+          git add index.json
+          git diff --cached --quiet || (git commit -m "Aktualizacja index.json" && git push)
