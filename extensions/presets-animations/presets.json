@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Dużo animacji",
+    "settings": {
+      "Animations": true,
+      "AnimBg": "aurora"
+    }
+  },
+  {
+    "name": "Spokojne tło – bąbelki",
+    "settings": {
+      "Animations": true,
+      "AnimBg": "bubbles"
+    }
+  },
+  {
+    "name": "Deszczowy dzień",
+    "settings": {
+      "Animations": true,
+      "AnimBg": "rain"
+    }
+  },
+  {
+    "name": "Bez animacji (oszczędność)",
+    "settings": {
+      "Animations": false,
+      "AnimBg": "none"
+    }
+  }
+]

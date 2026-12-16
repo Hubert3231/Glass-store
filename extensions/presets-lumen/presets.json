@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Lumen jasny",
+    "settings": {
+      "UiStyle": "lumen",
+      "Theme": "lumen-light"
+    }
+  },
+  {
+    "name": "Lumen ciemny",
+    "settings": {
+      "UiStyle": "lumen",
+      "Theme": "lumen-dark"
+    }
+  },
+  {
+    "name": "Powrót do klasycznego",
+    "settings": {
+      "UiStyle": "classic",
+      "Theme": "crystal"
+    }
+  }
+]

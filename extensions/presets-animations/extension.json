@@ -1,0 +1,12 @@
+{
+  "id": "presets-animations",
+  "type": "presets",
+  "name": "Animacje i tło",
+  "version": "1.0.0",
+  "description": "Cztery gotowe ustawienia animacji: zorza, bąbelki, deszcz albo całkowity spokój.",
+  "tags": [
+    "animacje",
+    "tło"
+  ],
+  "author": "Hubert3231"
+}

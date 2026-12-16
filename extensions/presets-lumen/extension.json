@@ -1,0 +1,13 @@
+{
+  "id": "presets-lumen",
+  "type": "presets",
+  "name": "Styl Lumen",
+  "version": "1.0.0",
+  "description": "Szybkie przełączanie między jasnym i ciemnym wyglądem Lumen oraz powrót do klasycznego stylu.",
+  "tags": [
+    "układ",
+    "lumen",
+    "styl"
+  ],
+  "author": "Hubert3231"
+}
