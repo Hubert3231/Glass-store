@@ -9,7 +9,7 @@ import hashlib, json, os, re, sys, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = os.path.join(ROOT, 'extensions')
-TYPES = {'wallpapers', 'themes', 'presets', 'userscript'}
+TYPES = {'wallpapers', 'themes', 'presets', 'userscript', 'quicklinks'}
 ID_RE = re.compile(r'^[a-z0-9][a-z0-9\-]{1,60}$')
 FILE_RE = re.compile(r'^[A-Za-z0-9._\-]{1,80}$')
 COLOR_RE = re.compile(r'^#[0-9a-fA-F]{6}$')
@@ -19,7 +19,7 @@ IMG_EXT = {'.jpg', '.jpeg', '.png', '.webp'}
 KINDS = {'dark-glass', 'light-glass', 'dark-solid', 'light-solid'}
 # klucze ustawień, które preset może zmieniać (to samo ogranicza aplikacja)
 PRESET_KEYS = {
-    'Accent': str, 'Density': str, 'TabStyle': str, 'TabLayout': str, 'IconPack': str, 'AnimBg': str, 'UiStyle': str,
+    'Theme': str, 'Accent': str, 'Density': str, 'TabStyle': str, 'TabLayout': str, 'IconPack': str, 'AnimBg': str, 'UiStyle': str,
     'SearchPos': str, 'ClockPos': str, 'Transparency': bool, 'Backdrop': str, 'GlassDim': int, 'Glass': int, 'SideCompact': bool,
     'SideBookmarks': bool, 'Animations': bool, 'AddressWidth': str, 'BookmarksBar': str, 'ShowTiles': bool, 'ShowWidgets': bool,
     'ShowClock': bool, 'ShowTitle': bool, 'ShowSearch': bool, 'ToolbarLeft': list, 'ToolbarRight': list,
@@ -58,6 +58,11 @@ def check_content(ext, typ, d, names):
             for k, v in (p.get('settings') or {}).items():
                 if k not in PRESET_KEYS: err(ext, f'preset {i}: niedozwolone ustawienie "{k}"')
                 elif not isinstance(v, PRESET_KEYS[k]) or (PRESET_KEYS[k] is int and isinstance(v, bool)): err(ext, f'preset {i}: zły typ wartości "{k}"')
+    elif typ == 'quicklinks':
+        data = load_json(ext, os.path.join(d, 'links.json')) if 'links.json' in names else err(ext, 'brak links.json')
+        if data is not None and (not isinstance(data, list) or not (1 <= len(data) <= 24)): err(ext, 'links.json: lista 1–24 adresów')
+        for i, l in enumerate(data or []):
+            if not l.get('title') or not re.match(r'^https://[A-Za-z0-9.\-]+(/[^\s]*)?$', str(l.get('url', ''))): err(ext, f'link {i}: brak nazwy lub zły adres https')
     elif typ == 'userscript':
         data = load_json(ext, os.path.join(d, 'script.json')) if 'script.json' in names else err(ext, 'brak script.json')
         if data:
@@ -99,7 +104,7 @@ def main():
         })
     if errors:
         print('BŁĘDY:'); [print(' -', e) for e in errors]; sys.exit(1)
-    order = {'wallpapers': 0, 'themes': 1, 'presets': 2, 'userscript': 3}
+    order = {'wallpapers': 0, 'themes': 1, 'presets': 2, 'quicklinks': 3, 'userscript': 4}
     items.sort(key=lambda x: (order.get(x['type'], 9), x['name']))
     index = {'schema': 1, 'name': 'Glass Store', 'updated': datetime.date.today().isoformat(), 'extensions': items}
     if check_only:

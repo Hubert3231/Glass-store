@@ -10,6 +10,7 @@ w tym repozytorium (`gb://store`) i instaluje wybrane rozszerzenia jednym klikni
 | `wallpapers` | zestaw tapet (jpg / png / webp) | same obrazy |
 | `themes` | motywy kolorystyczne paneli | `themes.json` |
 | `presets` | gotowe układy i ustawienia wyglądu | `presets.json` |
+| `quicklinks` | paczka ulubionych stron jako kafelki startowe | `links.json` |
 | `userscript` | style i skrypty dla wybranych stron | `script.json` |
 
 Każde rozszerzenie to folder `extensions/<id>/` z plikiem `extension.json`, obrazem `preview.jpg` (podgląd) i plikami rozszerzenia.
@@ -34,8 +35,11 @@ Lista motywów: `name`, `kind` (`dark-glass`, `light-glass`, `dark-solid`, `ligh
 
 ### presets.json
 Lista układów: `name` i `settings`. Dozwolone ustawienia: `Accent`, `Density`, `TabStyle`, `TabLayout`, `IconPack`, `AnimBg`,
-`UiStyle`, `SearchPos`, `ClockPos`, `Transparency`, `Backdrop`, `GlassDim`, `Glass`, `SideCompact`, `SideBookmarks`, `Animations`,
+`Theme`, `UiStyle`, `SearchPos`, `ClockPos`, `Transparency`, `Backdrop`, `GlassDim`, `Glass`, `SideCompact`, `SideBookmarks`, `Animations`,
 `AddressWidth`, `BookmarksBar`, `ShowTiles`, `ShowWidgets`, `ShowClock`, `ShowTitle`, `ShowSearch`, `ToolbarLeft`, `ToolbarRight`.
+
+### links.json
+Lista `{ "title": "Nazwa", "url": "https://strona.pl" }` (1–24 pozycji, tylko adresy https). Użytkownik dodaje je do swoich ulubionych jednym kliknięciem.
 
 ### script.json
 `name`, `matches` (np. `["youtube.com"]` albo `["*"]`), `css` (style) i `js` (skrypt). Skrypty uruchamiają się dopiero po zgodzie

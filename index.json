@@ -1,8 +1,102 @@
 {
   "schema": 1,
   "name": "Glass Store",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "extensions": [
+    {
+      "id": "wallpapers-dark-minimal",
+      "type": "wallpapers",
+      "name": "Ciemny minimalizm",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć bardzo ciemnych, minimalistycznych tapet z delikatnym świecącym okręgiem.",
+      "tags": [
+        "tapety",
+        "ciemne",
+        "minimalizm"
+      ],
+      "preview": "extensions/wallpapers-dark-minimal/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "ciemna-01.jpg",
+          "size": 113198,
+          "sha256": "6aa4b05fe1542a247d2ac23f8afb79f2f45e9d134083afb64773baed661f76de"
+        },
+        {
+          "name": "ciemna-02.jpg",
+          "size": 113171,
+          "sha256": "9785db17ee38e8daccb839f8ff3527ecaf5935c382fbb83176e1d8b1093ab2d5"
+        },
+        {
+          "name": "ciemna-03.jpg",
+          "size": 115658,
+          "sha256": "0835cb55522461002e1fd487cf261092190d3fc6c2f7286b647f528c85bbe48c"
+        },
+        {
+          "name": "ciemna-04.jpg",
+          "size": 113177,
+          "sha256": "6d1072438207f797d4eeabe982083066fa5af38c8b973df27c8bae168b6fdb0a"
+        },
+        {
+          "name": "ciemna-05.jpg",
+          "size": 115161,
+          "sha256": "6f5cd3de9a6571588fb2f30a1e6cf475ec2b11115182484d81689bd6a78c5c34"
+        },
+        {
+          "name": "ciemna-06.jpg",
+          "size": 111503,
+          "sha256": "465cc0309c424ee2e2caba7b8ef6bd7d8c5aa1802f0f9b73e126ce749f666280"
+        }
+      ]
+    },
+    {
+      "id": "wallpapers-waves",
+      "type": "wallpapers",
+      "name": "Fale",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć tapet z falującymi warstwami w kolorach morza, zachodu i fioletu.",
+      "tags": [
+        "tapety",
+        "fale",
+        "gradient"
+      ],
+      "preview": "extensions/wallpapers-waves/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "fale-01.jpg",
+          "size": 98229,
+          "sha256": "9e1864ede27b6a37a3d35a982433347f4c7ab4088d3683398a57c37cfcced0c2"
+        },
+        {
+          "name": "fale-02.jpg",
+          "size": 102251,
+          "sha256": "20660dfcbdb41a8601dc3f9de66b3b8bd809b80d4337b16e582ce694d14aec7d"
+        },
+        {
+          "name": "fale-03.jpg",
+          "size": 99563,
+          "sha256": "c49838d92798e0d620c9fb4ebe037417c48ccdb4b926488dc1d652c08e251d40"
+        },
+        {
+          "name": "fale-04.jpg",
+          "size": 98301,
+          "sha256": "dccb64c829d5635d49dc9b4dde76765cc9bb5e9c0a566f4a396fffb9f788da49"
+        },
+        {
+          "name": "fale-05.jpg",
+          "size": 101911,
+          "sha256": "22e9cbea03f70c0c274e2dc91651db4029532dc83a444096be9f93b03981852c"
+        },
+        {
+          "name": "fale-06.jpg",
+          "size": 104402,
+          "sha256": "d760c006b78af0a91306a5ddcea402a04571fa8298abd1975105dcd531f769d1"
+        }
+      ]
+    },
     {
       "id": "wallpapers-lowpoly",
       "type": "wallpapers",
@@ -94,6 +188,52 @@
           "name": "krajobraz-06.jpg",
           "size": 104779,
           "sha256": "59e883c80796cdd608cfd835d214c66a3a22a207c6f8e3224e8669414e3f1cea"
+        }
+      ]
+    },
+    {
+      "id": "wallpapers-blobs",
+      "type": "wallpapers",
+      "name": "Miękkie plamy",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sześć abstrakcyjnych, rozmytych tapet z kolorowymi plamami światła.",
+      "tags": [
+        "tapety",
+        "abstrakcja"
+      ],
+      "preview": "extensions/wallpapers-blobs/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "plamy-01.jpg",
+          "size": 79271,
+          "sha256": "fa3d3a80d307f7b5a2c26550b51278d6ffebb788aaa2e9ab553139de292a9888"
+        },
+        {
+          "name": "plamy-02.jpg",
+          "size": 79905,
+          "sha256": "2ae1f42b0b27adfdf5f7d58ef0c84017302ced8136626a4218c2f2a6b50b638e"
+        },
+        {
+          "name": "plamy-03.jpg",
+          "size": 86533,
+          "sha256": "f97808e52887f85284929b2ff389d81c811184896593f3bf8bcf7c5d35c88d9f"
+        },
+        {
+          "name": "plamy-04.jpg",
+          "size": 79516,
+          "sha256": "99378384bb3186c2c230ca267c0bf6a235f37432a412f2cfab4a4c84b8c2621a"
+        },
+        {
+          "name": "plamy-05.jpg",
+          "size": 87818,
+          "sha256": "12f6a2de8ca78bb1e5709ecea2a9f57b828e82c7ca86734ad418d55b072cd9c5"
+        },
+        {
+          "name": "plamy-06.jpg",
+          "size": 82144,
+          "sha256": "3482ca64110c7c721df5753e8cbcb36ba892d3a0e8721c421fb14f68e2bbefa7"
         }
       ]
     },
@@ -234,6 +374,71 @@
       ]
     },
     {
+      "id": "themes-nature",
+      "type": "themes",
+      "name": "Natura",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery motywy inspirowane przyrodą: pustynia, morze, las i wulkan.",
+      "tags": [
+        "motywy",
+        "natura"
+      ],
+      "preview": "extensions/themes-nature/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 749,
+          "sha256": "d685a24987d876069202f2d6dde6f8e910d8e122343cb32da611d7b409fe1757"
+        }
+      ]
+    },
+    {
+      "id": "themes-neon",
+      "type": "themes",
+      "name": "Neony",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery ciemne motywy z jaskrawymi akcentami w stylu neonów.",
+      "tags": [
+        "motywy",
+        "ciemne",
+        "neon"
+      ],
+      "preview": "extensions/themes-neon/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 776,
+          "sha256": "91941bc377bb5ffede947132a56d2c9247172b2f8ad691bf229fc046bee31500"
+        }
+      ]
+    },
+    {
+      "id": "themes-pastel-glass",
+      "type": "themes",
+      "name": "Pastelowe szkło",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery jasne, półprzezroczyste motywy w pastelowych kolorach.",
+      "tags": [
+        "motywy",
+        "jasne",
+        "szkło"
+      ],
+      "preview": "extensions/themes-pastel-glass/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "themes.json",
+          "size": 764,
+          "sha256": "73d78fc9f7e71e0f60b3dd380273779172be6895d567b8eb319b6bf6ebbc338f"
+        }
+      ]
+    },
+    {
       "id": "themes-retro",
       "type": "themes",
       "name": "Retro",
@@ -276,6 +481,27 @@
       ]
     },
     {
+      "id": "presets-animations",
+      "type": "presets",
+      "name": "Animacje i tło",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery gotowe ustawienia animacji: zorza, bąbelki, deszcz albo całkowity spokój.",
+      "tags": [
+        "animacje",
+        "tło"
+      ],
+      "preview": "extensions/presets-animations/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "presets.json",
+          "size": 485,
+          "sha256": "8d8902f40b83e3604a5a4afd869892f53278c089fc6efd143753baf0bb30c9e2"
+        }
+      ]
+    },
+    {
       "id": "presets-start",
       "type": "presets",
       "name": "Strony startowe",
@@ -293,6 +519,28 @@
           "name": "presets.json",
           "size": 782,
           "sha256": "04ad7ee06abd9d2c2fee73bcdebf1425149263695875eb7aa1ff8273994e5526"
+        }
+      ]
+    },
+    {
+      "id": "presets-lumen",
+      "type": "presets",
+      "name": "Styl Lumen",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Szybkie przełączanie między jasnym i ciemnym wyglądem Lumen oraz powrót do klasycznego stylu.",
+      "tags": [
+        "układ",
+        "lumen",
+        "styl"
+      ],
+      "preview": "extensions/presets-lumen/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "presets.json",
+          "size": 356,
+          "sha256": "97acea6f2fe5af11ee3a005e12c89439e7992a2dfb4d009a4b3fa14e1dac054f"
         }
       ]
     },
@@ -315,6 +563,132 @@
           "name": "presets.json",
           "size": 1062,
           "sha256": "2ca1ff74c6ccbc3d117ed199d00e4d2adc317e41d062f8c799eace24349e9aa9"
+        }
+      ]
+    },
+    {
+      "id": "links-dev",
+      "type": "quicklinks",
+      "name": "Dla programistów",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Narzędzia i dokumentacje, których programista używa codziennie.",
+      "tags": [
+        "ulubione",
+        "programowanie"
+      ],
+      "preview": "extensions/links-dev/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "links.json",
+          "size": 828,
+          "sha256": "79afba8e940ce4fa80f1fb3c3da418f90f7f6581e263a1d5baadaa044e203120"
+        }
+      ]
+    },
+    {
+      "id": "links-learning",
+      "type": "quicklinks",
+      "name": "Nauka",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Encyklopedie, kursy i narzędzia do nauki.",
+      "tags": [
+        "ulubione",
+        "nauka"
+      ],
+      "preview": "extensions/links-learning/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "links.json",
+          "size": 856,
+          "sha256": "18e7217a5aee5891d8897839a23a2bef45233eeb71181c13459899691ea87526"
+        }
+      ]
+    },
+    {
+      "id": "links-work",
+      "type": "quicklinks",
+      "name": "Poczta i praca",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Poczta, dyski i narzędzia biurowe.",
+      "tags": [
+        "ulubione",
+        "praca"
+      ],
+      "preview": "extensions/links-work/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "links.json",
+          "size": 858,
+          "sha256": "8c89b6e52ddda8181466d345e36293f7b5e6c0f11710a4929942bd355778fd2f"
+        }
+      ]
+    },
+    {
+      "id": "links-media",
+      "type": "quicklinks",
+      "name": "Rozrywka i wideo",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Wideo, muzyka i seriale w jednym miejscu.",
+      "tags": [
+        "ulubione",
+        "rozrywka"
+      ],
+      "preview": "extensions/links-media/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "links.json",
+          "size": 819,
+          "sha256": "3280ec176641b5c8552a5243941a38a9eb7d99ff71f23ac5e553bfbd0c62dadf"
+        }
+      ]
+    },
+    {
+      "id": "links-news",
+      "type": "quicklinks",
+      "name": "Wiadomości (Polska)",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Dwanaście popularnych polskich serwisów informacyjnych jako kafelki na stronie startowej.",
+      "tags": [
+        "ulubione",
+        "wiadomości"
+      ],
+      "preview": "extensions/links-news/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "links.json",
+          "size": 826,
+          "sha256": "b7930e637cafaa4198912c6ef31f8ff7430f4ffdce59010813c6d97d37a80dac"
+        }
+      ]
+    },
+    {
+      "id": "links-shopping",
+      "type": "quicklinks",
+      "name": "Zakupy",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Sklepy i porównywarki cen.",
+      "tags": [
+        "ulubione",
+        "zakupy"
+      ],
+      "preview": "extensions/links-shopping/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "links.json",
+          "size": 823,
+          "sha256": "e36620b716406014fa130003a95a9956c2a28e619c3d65c6ff8f47a8c061a2ba"
         }
       ]
     },
@@ -367,6 +741,122 @@
       ]
     },
     {
+      "id": "script-night-filter",
+      "type": "userscript",
+      "name": "Filtr światła nocnego",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Ociepla kolory wszystkich stron i lekko przyciemnia je wieczorem – mniej męczy oczy.",
+      "tags": [
+        "funkcje",
+        "oczy",
+        "noc"
+      ],
+      "preview": "extensions/script-night-filter/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 155,
+          "sha256": "3492295cf7953bbdf5f1ec33a89a3d9fb5d8fb07eab37b51fae1c8b5572d23f2"
+        }
+      ]
+    },
+    {
+      "id": "script-wide-github",
+      "type": "userscript",
+      "name": "GitHub na całą szerokość",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Rozciąga treść GitHuba na całą szerokość okna – więcej kodu na ekranie.",
+      "tags": [
+        "funkcje",
+        "github"
+      ],
+      "preview": "extensions/script-wide-github/preview.jpg",
+      "permissions": [
+        "github.com"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 213,
+          "sha256": "0e170db70a3f144fc82272b3396b172b534eb090f298ac5f2764ed5dfb2c7500"
+        }
+      ]
+    },
+    {
+      "id": "script-selection-color",
+      "type": "userscript",
+      "name": "Kolor zaznaczenia",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Zaznaczony tekst na każdej stronie podświetla się ciepłym żółtym kolorem.",
+      "tags": [
+        "funkcje",
+        "wygląd"
+      ],
+      "preview": "extensions/script-selection-color/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 151,
+          "sha256": "0717c2d23fb688308173139e6cab957910e95c7a61ed947b5e917ba45e03f660"
+        }
+      ]
+    },
+    {
+      "id": "script-copy-code",
+      "type": "userscript",
+      "name": "Kopiowanie kodu jednym kliknięciem",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Dodaje przycisk „Kopiuj” do każdego bloku kodu na stronie.",
+      "tags": [
+        "funkcje",
+        "programowanie"
+      ],
+      "preview": "extensions/script-copy-code/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 1123,
+          "sha256": "574d347082b377d956b2c5b6e9c6ee80352d6448c89561273a1c69ccc632c998"
+        }
+      ]
+    },
+    {
+      "id": "script-scroll-progress",
+      "type": "userscript",
+      "name": "Pasek postępu czytania",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cienki pasek na górze strony pokazuje, ile już przewinąłeś.",
+      "tags": [
+        "funkcje",
+        "czytanie"
+      ],
+      "preview": "extensions/script-scroll-progress/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 613,
+          "sha256": "d44d63820ca213c8ad071eefbb0cda511b3640a3283bd25778a4a0a1f7c7f5b7"
+        }
+      ]
+    },
+    {
       "id": "script-back-to-top",
       "type": "userscript",
       "name": "Przycisk „na górę”",
@@ -386,6 +876,75 @@
           "name": "script.json",
           "size": 909,
           "sha256": "08ae3389feed5b5f1f2f90e2bf213ecbce626b4c143bb87da950aa60e398bd7e"
+        }
+      ]
+    },
+    {
+      "id": "script-smooth-scroll",
+      "type": "userscript",
+      "name": "Płynne przewijanie",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Włącza płynne przewijanie do kotwic i przycisków „na górę” na wszystkich stronach.",
+      "tags": [
+        "funkcje",
+        "płynność"
+      ],
+      "preview": "extensions/script-smooth-scroll/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 126,
+          "sha256": "f628d9bd3cfa70de6a1b0b2760342889446b6b81efe18aedea773092a11d7928"
+        }
+      ]
+    },
+    {
+      "id": "script-focus-outline",
+      "type": "userscript",
+      "name": "Widoczne zaznaczenie klawiatury",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Dodaje wyraźną ramkę wokół elementu wybranego klawiaturą (Tab) – pomaga w nawigacji bez myszy.",
+      "tags": [
+        "funkcje",
+        "dostępność"
+      ],
+      "preview": "extensions/script-focus-outline/preview.jpg",
+      "permissions": [
+        "*"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 199,
+          "sha256": "495cded9eaac46ec58f1fd3351c3e6c28aa4fe42f3c666ca191ace52536a3724"
+        }
+      ]
+    },
+    {
+      "id": "script-wikipedia-wide",
+      "type": "userscript",
+      "name": "Wikipedia szeroko",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Usuwa wąską kolumnę artykułu na Wikipedii i poprawia czytelność tekstu.",
+      "tags": [
+        "funkcje",
+        "wikipedia"
+      ],
+      "preview": "extensions/script-wikipedia-wide/preview.jpg",
+      "permissions": [
+        "wikipedia.org"
+      ],
+      "files": [
+        {
+          "name": "script.json",
+          "size": 231,
+          "sha256": "e3fa239bc097d4e4be6a955e6aee191ddaf851ad42ca3cebea2098f05f531bec"
         }
       ]
     },
