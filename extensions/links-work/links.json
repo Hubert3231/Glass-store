@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Gmail",
+    "url": "https://mail.google.com"
+  },
+  {
+    "title": "Outlook",
+    "url": "https://outlook.live.com"
+  },
+  {
+    "title": "Poczta WP",
+    "url": "https://poczta.wp.pl"
+  },
+  {
+    "title": "Poczta Onet",
+    "url": "https://poczta.onet.pl"
+  },
+  {
+    "title": "Dysk Google",
+    "url": "https://drive.google.com"
+  },
+  {
+    "title": "OneDrive",
+    "url": "https://onedrive.live.com"
+  },
+  {
+    "title": "Dokumenty Google",
+    "url": "https://docs.google.com"
+  },
+  {
+    "title": "Office",
+    "url": "https://www.office.com"
+  },
+  {
+    "title": "Kalendarz Google",
+    "url": "https://calendar.google.com"
+  },
+  {
+    "title": "Notion",
+    "url": "https://www.notion.so"
+  },
+  {
+    "title": "Trello",
+    "url": "https://trello.com"
+  },
+  {
+    "title": "Canva",
+    "url": "https://www.canva.com"
+  }
+]

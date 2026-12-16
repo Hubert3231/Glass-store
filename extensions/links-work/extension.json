@@ -1,0 +1,12 @@
+{
+  "id": "links-work",
+  "type": "quicklinks",
+  "name": "Poczta i praca",
+  "version": "1.0.0",
+  "description": "Poczta, dyski i narzędzia biurowe.",
+  "tags": [
+    "ulubione",
+    "praca"
+  ],
+  "author": "Hubert3231"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "links-news",
+  "type": "quicklinks",
+  "name": "Wiadomości (Polska)",
+  "version": "1.0.0",
+  "description": "Dwanaście popularnych polskich serwisów informacyjnych jako kafelki na stronie startowej.",
+  "tags": [
+    "ulubione",
+    "wiadomości"
+  ],
+  "author": "Hubert3231"
+}

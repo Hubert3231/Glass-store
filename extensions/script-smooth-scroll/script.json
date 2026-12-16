@@ -1,0 +1,8 @@
+{
+  "name": "Płynne przewijanie",
+  "matches": [
+    "*"
+  ],
+  "css": "html{scroll-behavior:smooth!important}",
+  "js": ""
+}

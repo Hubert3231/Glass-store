@@ -1,0 +1,12 @@
+{
+  "id": "links-dev",
+  "type": "quicklinks",
+  "name": "Dla programistów",
+  "version": "1.0.0",
+  "description": "Narzędzia i dokumentacje, których programista używa codziennie.",
+  "tags": [
+    "ulubione",
+    "programowanie"
+  ],
+  "author": "Hubert3231"
+}

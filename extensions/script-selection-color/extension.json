@@ -1,0 +1,15 @@
+{
+  "id": "script-selection-color",
+  "type": "userscript",
+  "name": "Kolor zaznaczenia",
+  "version": "1.0.0",
+  "description": "Zaznaczony tekst na każdej stronie podświetla się ciepłym żółtym kolorem.",
+  "tags": [
+    "funkcje",
+    "wygląd"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

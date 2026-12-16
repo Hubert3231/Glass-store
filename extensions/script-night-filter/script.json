@@ -1,0 +1,8 @@
+{
+  "name": "Filtr światła nocnego",
+  "matches": [
+    "*"
+  ],
+  "css": "html{filter:sepia(.32) saturate(.92) brightness(.94)!important}",
+  "js": ""
+}

@@ -1,0 +1,12 @@
+{
+  "id": "links-learning",
+  "type": "quicklinks",
+  "name": "Nauka",
+  "version": "1.0.0",
+  "description": "Encyklopedie, kursy i narzędzia do nauki.",
+  "tags": [
+    "ulubione",
+    "nauka"
+  ],
+  "author": "Hubert3231"
+}

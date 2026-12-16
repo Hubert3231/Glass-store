@@ -1,0 +1,13 @@
+{
+  "id": "wallpapers-dark-minimal",
+  "type": "wallpapers",
+  "name": "Ciemny minimalizm",
+  "version": "1.0.0",
+  "description": "Sześć bardzo ciemnych, minimalistycznych tapet z delikatnym świecącym okręgiem.",
+  "tags": [
+    "tapety",
+    "ciemne",
+    "minimalizm"
+  ],
+  "author": "Hubert3231"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "script-smooth-scroll",
+  "type": "userscript",
+  "name": "Płynne przewijanie",
+  "version": "1.0.0",
+  "description": "Włącza płynne przewijanie do kotwic i przycisków „na górę” na wszystkich stronach.",
+  "tags": [
+    "funkcje",
+    "płynność"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

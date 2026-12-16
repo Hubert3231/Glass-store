@@ -1,0 +1,12 @@
+{
+  "id": "links-media",
+  "type": "quicklinks",
+  "name": "Rozrywka i wideo",
+  "version": "1.0.0",
+  "description": "Wideo, muzyka i seriale w jednym miejscu.",
+  "tags": [
+    "ulubione",
+    "rozrywka"
+  ],
+  "author": "Hubert3231"
+}

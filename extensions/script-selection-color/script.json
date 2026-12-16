@@ -1,0 +1,8 @@
+{
+  "name": "Kolor zaznaczenia",
+  "matches": [
+    "*"
+  ],
+  "css": "::selection{background:#ffd166!important;color:#1a1a1a!important}",
+  "js": ""
+}

@@ -1,0 +1,12 @@
+{
+  "id": "wallpapers-blobs",
+  "type": "wallpapers",
+  "name": "Miękkie plamy",
+  "version": "1.0.0",
+  "description": "Sześć abstrakcyjnych, rozmytych tapet z kolorowymi plamami światła.",
+  "tags": [
+    "tapety",
+    "abstrakcja"
+  ],
+  "author": "Hubert3231"
+}

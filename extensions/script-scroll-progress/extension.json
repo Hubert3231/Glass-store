@@ -1,0 +1,15 @@
+{
+  "id": "script-scroll-progress",
+  "type": "userscript",
+  "name": "Pasek postępu czytania",
+  "version": "1.0.0",
+  "description": "Cienki pasek na górze strony pokazuje, ile już przewinąłeś.",
+  "tags": [
+    "funkcje",
+    "czytanie"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

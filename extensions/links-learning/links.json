@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Wikipedia",
+    "url": "https://pl.wikipedia.org"
+  },
+  {
+    "title": "Khan Academy",
+    "url": "https://pl.khanacademy.org"
+  },
+  {
+    "title": "Duolingo",
+    "url": "https://www.duolingo.com"
+  },
+  {
+    "title": "Coursera",
+    "url": "https://www.coursera.org"
+  },
+  {
+    "title": "edX",
+    "url": "https://www.edx.org"
+  },
+  {
+    "title": "Google Scholar",
+    "url": "https://scholar.google.com"
+  },
+  {
+    "title": "Quizlet",
+    "url": "https://quizlet.com"
+  },
+  {
+    "title": "Wolfram Alpha",
+    "url": "https://www.wolframalpha.com"
+  },
+  {
+    "title": "Sjp.pl",
+    "url": "https://sjp.pl"
+  },
+  {
+    "title": "Tłumacz Google",
+    "url": "https://translate.google.pl"
+  },
+  {
+    "title": "DeepL",
+    "url": "https://www.deepl.com"
+  },
+  {
+    "title": "TED",
+    "url": "https://www.ted.com"
+  }
+]

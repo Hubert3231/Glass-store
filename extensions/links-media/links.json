@@ -1,0 +1,50 @@
+[
+  {
+    "title": "YouTube",
+    "url": "https://www.youtube.com"
+  },
+  {
+    "title": "Netflix",
+    "url": "https://www.netflix.com"
+  },
+  {
+    "title": "Twitch",
+    "url": "https://www.twitch.tv"
+  },
+  {
+    "title": "Spotify",
+    "url": "https://open.spotify.com"
+  },
+  {
+    "title": "SoundCloud",
+    "url": "https://soundcloud.com"
+  },
+  {
+    "title": "Filmweb",
+    "url": "https://www.filmweb.pl"
+  },
+  {
+    "title": "Disney+",
+    "url": "https://www.disneyplus.com"
+  },
+  {
+    "title": "Max",
+    "url": "https://www.max.com"
+  },
+  {
+    "title": "Prime Video",
+    "url": "https://www.primevideo.com"
+  },
+  {
+    "title": "Player",
+    "url": "https://player.pl"
+  },
+  {
+    "title": "CDA",
+    "url": "https://www.cda.pl"
+  },
+  {
+    "title": "Vimeo",
+    "url": "https://vimeo.com"
+  }
+]

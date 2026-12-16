@@ -1,0 +1,15 @@
+{
+  "id": "script-copy-code",
+  "type": "userscript",
+  "name": "Kopiowanie kodu jednym kliknięciem",
+  "version": "1.0.0",
+  "description": "Dodaje przycisk „Kopiuj” do każdego bloku kodu na stronie.",
+  "tags": [
+    "funkcje",
+    "programowanie"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

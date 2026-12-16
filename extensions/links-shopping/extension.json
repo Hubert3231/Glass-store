@@ -1,0 +1,12 @@
+{
+  "id": "links-shopping",
+  "type": "quicklinks",
+  "name": "Zakupy",
+  "version": "1.0.0",
+  "description": "Sklepy i porównywarki cen.",
+  "tags": [
+    "ulubione",
+    "zakupy"
+  ],
+  "author": "Hubert3231"
+}

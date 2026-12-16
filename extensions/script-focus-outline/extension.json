@@ -1,0 +1,15 @@
+{
+  "id": "script-focus-outline",
+  "type": "userscript",
+  "name": "Widoczne zaznaczenie klawiatury",
+  "version": "1.0.0",
+  "description": "Dodaje wyraźną ramkę wokół elementu wybranego klawiaturą (Tab) – pomaga w nawigacji bez myszy.",
+  "tags": [
+    "funkcje",
+    "dostępność"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}

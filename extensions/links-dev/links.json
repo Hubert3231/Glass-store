@@ -1,0 +1,50 @@
+[
+  {
+    "title": "GitHub",
+    "url": "https://github.com"
+  },
+  {
+    "title": "Stack Overflow",
+    "url": "https://stackoverflow.com"
+  },
+  {
+    "title": "MDN",
+    "url": "https://developer.mozilla.org"
+  },
+  {
+    "title": "npm",
+    "url": "https://www.npmjs.com"
+  },
+  {
+    "title": "Docker Hub",
+    "url": "https://hub.docker.com"
+  },
+  {
+    "title": "Can I use",
+    "url": "https://caniuse.com"
+  },
+  {
+    "title": "DevDocs",
+    "url": "https://devdocs.io"
+  },
+  {
+    "title": "Regex101",
+    "url": "https://regex101.com"
+  },
+  {
+    "title": "Microsoft Learn",
+    "url": "https://learn.microsoft.com"
+  },
+  {
+    "title": "NuGet",
+    "url": "https://www.nuget.org"
+  },
+  {
+    "title": "crates.io",
+    "url": "https://crates.io"
+  },
+  {
+    "title": "PyPI",
+    "url": "https://pypi.org"
+  }
+]

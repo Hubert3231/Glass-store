@@ -1,0 +1,8 @@
+{
+  "name": "Kopiowanie kodu jednym kliknięciem",
+  "matches": [
+    "*"
+  ],
+  "css": "",
+  "js": "var pre=document.querySelectorAll('pre');function setup(){document.querySelectorAll('pre:not([data-gbcopy])').forEach(function(p){if((p.innerText||'').trim().length<12)return;p.setAttribute('data-gbcopy','1');var r=p.getBoundingClientRect();p.style.position=p.style.position||'relative';var b=document.createElement('button');b.textContent='Kopiuj';b.style.cssText='position:absolute;top:6px;right:6px;padding:3px 9px;border:0;border-radius:6px;background:rgba(0,0,0,.65);color:#fff;font:12px system-ui;cursor:pointer;opacity:0;transition:opacity .15s;z-index:5';p.addEventListener('mouseenter',function(){b.style.opacity='1'});p.addEventListener('mouseleave',function(){b.style.opacity='0'});b.onclick=function(){try{navigator.clipboard.writeText(p.innerText.replace(/Kopiuj$/,'').trim());b.textContent='Skopiowano';setTimeout(function(){b.textContent='Kopiuj'},1400);}catch(e){}};p.appendChild(b);});}\ndocument.addEventListener('DOMContentLoaded',setup);window.addEventListener('load',setup);setInterval(setup,2500);"
+}

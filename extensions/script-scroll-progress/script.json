@@ -1,0 +1,8 @@
+{
+  "name": "Pasek postępu czytania",
+  "matches": [
+    "*"
+  ],
+  "css": "",
+  "js": "var bar=document.createElement('div');bar.style.cssText='position:fixed;top:0;left:0;height:3px;width:0;background:#0A84FF;z-index:2147483647;pointer-events:none;transition:width .08s linear';var add=function(){if(document.body&&!bar.isConnected)document.body.appendChild(bar)};add();document.addEventListener('DOMContentLoaded',add);window.addEventListener('scroll',function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?Math.min(100,(h.scrollTop/m)*100):0)+'%';},{passive:true});"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "script-night-filter",
+  "type": "userscript",
+  "name": "Filtr światła nocnego",
+  "version": "1.0.0",
+  "description": "Ociepla kolory wszystkich stron i lekko przyciemnia je wieczorem – mniej męczy oczy.",
+  "tags": [
+    "funkcje",
+    "oczy",
+    "noc"
+  ],
+  "permissions": [
+    "*"
+  ],
+  "author": "Hubert3231"
+}
