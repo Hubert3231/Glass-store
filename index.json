@@ -416,6 +416,27 @@
       ]
     },
     {
+      "id": "presets-animations",
+      "type": "presets",
+      "name": "Animacje i tło",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Cztery gotowe ustawienia animacji: zorza, bąbelki, deszcz albo całkowity spokój.",
+      "tags": [
+        "animacje",
+        "tło"
+      ],
+      "preview": "extensions/presets-animations/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "presets.json",
+          "size": 485,
+          "sha256": "8d8902f40b83e3604a5a4afd869892f53278c089fc6efd143753baf0bb30c9e2"
+        }
+      ]
+    },
+    {
       "id": "presets-start",
       "type": "presets",
       "name": "Strony startowe",
@@ -433,6 +454,28 @@
           "name": "presets.json",
           "size": 782,
           "sha256": "04ad7ee06abd9d2c2fee73bcdebf1425149263695875eb7aa1ff8273994e5526"
+        }
+      ]
+    },
+    {
+      "id": "presets-lumen",
+      "type": "presets",
+      "name": "Styl Lumen",
+      "version": "1.0.0",
+      "author": "Hubert3231",
+      "description": "Szybkie przełączanie między jasnym i ciemnym wyglądem Lumen oraz powrót do klasycznego stylu.",
+      "tags": [
+        "układ",
+        "lumen",
+        "styl"
+      ],
+      "preview": "extensions/presets-lumen/preview.jpg",
+      "permissions": [],
+      "files": [
+        {
+          "name": "presets.json",
+          "size": 356,
+          "sha256": "97acea6f2fe5af11ee3a005e12c89439e7992a2dfb4d009a4b3fa14e1dac054f"
         }
       ]
     },
@@ -574,7 +617,7 @@
         "ulubione",
         "zakupy"
       ],
-      "preview": "",
+      "preview": "extensions/links-shopping/preview.jpg",
       "permissions": [],
       "files": [
         {
